@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Камень, ножницы, бумага</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>✊ Камень ✋ Ножницы ✌️ Бумага</h1>
+        <p class="subtitle">Игра на блокчейне BNB Smart Chain</p>
+        
+        <div class="balance-section">
+            <p>💰 Баланс контракта: <span id="contractBalance">0</span> tBNB</p>
+        </div>
+        
+        <div class="bet-section">
+            <label>💵 Сумма ставки (tBNB):</label>
+            <input type="number" id="betAmount" step="0.000001" min="0.000001" value="0.000001">
+            <p class="hint">Ставка: 0.000001 tBNB (как в контракте)</p>
+        </div>
+        
+        <div class="buttons">
+    <button id="play0" class="choice-btn rock">✊ Камень</button>
+    <button id="play1" class="choice-btn scissors">✌️ Ножницы</button>
+    <button id="play2" class="choice-btn paper">✋ Бумага</button>
+</div>
+        
+        <div class="result-section">
+            <button id="getGamePlayed" class="result-btn">📊 Результат последней игры</button>
+            <div class="result-display">
+                <h3>Результат:</h3>
+                <p id="result">Ожидание игры...</p>
+            </div>
+        </div>
+        
+        <div class="info">
+            <p>🔹 Камень побеждает Ножницы</p>
+            <p>🔹 Ножницы побеждают Бумагу</p>
+            <p>🔹 Бумага побеждает Камень</p>
+            <p>🔹 При ничьей ставка возвращается</p>
+            <p>🔹 При выигрыше вы получаете x2 от ставки</p>
+        </div>
+    </div>
+</body>
+</html>
